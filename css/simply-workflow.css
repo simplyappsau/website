@@ -320,12 +320,11 @@
 @media (min-width: 40rem) {
   .sw-page #why { padding-top: 5.5rem; padding-bottom: 0; }
   .sw-page #practice-year { padding-top: 5rem; }
-}
-@media (min-width: 56rem) {
-  .sw-why-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+  .sw-why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
   .sw-why-card { padding: 1.75rem; }
 }
-
 @media (min-width: 56rem) {
-  .sw-page .sw-why-card h3 { min-height: 2.5em; }
+  .sw-why-card { padding: 2rem; }
 }
+
+.sw-why-card .sw-year-foot a { color: var(--navy); }
