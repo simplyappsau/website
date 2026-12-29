@@ -328,3 +328,44 @@
 }
 
 .sw-why-card .sw-year-foot a { color: var(--navy); }
+
+.sw-page .sw-why-trial {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--sw-cream);
+}
+.sw-why-trial .sw-why-num { margin: 0; }
+.sw-page .sw-why-trial h3 {
+  font-family: Georgia, "Iowan Old Style", Palatino, serif;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 1.25;
+  margin: 0 0 0.5rem;
+  color: var(--sw-cream);
+}
+.sw-page .sw-why-trial p { margin: 0; color: var(--sw-cream); }
+.sw-page .sw-why-trial .button.sw-primary {
+  background: var(--coral);
+  border-color: var(--coral);
+  color: var(--navy);
+  text-align: center;
+  white-space: nowrap;
+  justify-self: start;
+}
+.sw-page .sw-why-trial .button.sw-primary:hover {
+  background: var(--sw-cream);
+  border-color: var(--sw-cream);
+  color: var(--navy);
+}
+@media (min-width: 40rem) {
+  .sw-page .sw-why-trial {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.75rem 2rem;
+  }
+}
