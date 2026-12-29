@@ -111,10 +111,6 @@
 .sw-billing dt { font-weight: 700; margin-bottom: 0.2rem; }
 .sw-billing dd { margin: 0; color: var(--muted); }
 
-.sw-about { display: grid; gap: 0.5rem 2.5rem; }
-.sw-about h2 { max-width: 16ch; }
-.sw-about p:not(.kicker) { color: var(--navy-soft); margin: 0 0 1rem; }
-
 .sw-final { background: var(--navy); color: var(--sw-cream); border-radius: 1.1rem; padding: 2rem 1.4rem; text-align: center; }
 .sw-final h2 { font-family: Georgia, "Iowan Old Style", Palatino, serif; font-weight: 400; font-size: clamp(1.7rem, 3.5vw, 2.3rem); line-height: 1.2; }
 .sw-final > p { margin-inline: auto; max-width: 38rem; }
@@ -161,5 +157,4 @@
   .sw-feature-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .sw-price-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .sw-price { padding: 1.25rem 1rem; }
-  .sw-about { grid-template-columns: 1fr 1.4fr; align-items: start; }
 }
