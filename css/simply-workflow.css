@@ -289,3 +289,43 @@
 @media (max-width: 30rem) {
   .sw-product { margin-bottom: 1.25rem; row-gap: 0.4rem; }
 }
+
+/* Why Simply Workflow? */
+.sw-page #why { padding-top: 4rem; padding-bottom: 0; }
+.sw-page #practice-year { padding-top: 4rem; }
+.sw-why-grid { display: grid; gap: 1rem; }
+.sw-why-card { padding: 1.5rem; display: flex; flex-direction: column; }
+.sw-why-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  margin-bottom: 1.25rem;
+  border-radius: 50%;
+  background: var(--sw-cream);
+  color: var(--navy);
+  font-family: Georgia, "Iowan Old Style", Palatino, serif;
+  font-size: 1rem;
+}
+.sw-page .sw-why-card h3 {
+  font-family: Georgia, "Iowan Old Style", Palatino, serif;
+  font-weight: 400;
+  font-size: 1.4rem;
+  line-height: 1.25;
+  margin: 0 0 0.85rem;
+}
+.sw-page .sw-why-card > p { margin: 0 0 1.4rem; }
+
+@media (min-width: 40rem) {
+  .sw-page #why { padding-top: 5.5rem; padding-bottom: 0; }
+  .sw-page #practice-year { padding-top: 5rem; }
+}
+@media (min-width: 56rem) {
+  .sw-why-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+  .sw-why-card { padding: 1.75rem; }
+}
+
+@media (min-width: 56rem) {
+  .sw-page .sw-why-card h3 { min-height: 2.5em; }
+}
