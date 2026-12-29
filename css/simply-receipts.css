@@ -1,0 +1,58 @@
+/* Simply Receipts launch pages */
+.sr-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  padding-top: 1rem;
+}
+.sr-card-links > a:not(.button) { color: var(--coral-dark); }
+.sr-card-links .button { color: #fff; padding: 0.45rem 1rem; }
+.sr-availability, .sr-note { color: var(--muted); font-size: 0.95rem; }
+.sr-availability { margin: 0.75rem 0 0; }
+#pricing { scroll-margin-top: 1rem; }
+.sr-pricing {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--paper-card);
+  border: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+}
+.sr-caption { text-align: left; font-weight: 700; padding: 0 0 0.5rem; }
+.sr-pricing th, .sr-pricing td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.sr-pricing thead { background: var(--navy); color: #fff; }
+.sr-pricing tbody tr:last-child th, .sr-pricing tbody tr:last-child td { border-bottom: 0; }
+@media (max-width: 40rem) {
+  .sr-pricing, .sr-pricing tbody, .sr-pricing tr, .sr-pricing th, .sr-pricing td { display: block; width: 100%; }
+  .sr-pricing thead {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); white-space: nowrap;
+  }
+  .sr-pricing { background: transparent; border: 0; }
+  .sr-pricing tr {
+    background: var(--paper-card);
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    margin-bottom: 0.85rem;
+    padding: 0.35rem 0;
+  }
+  .sr-pricing tbody th, .sr-pricing tbody td {
+    border: 0;
+    padding: 0.25rem 1rem;
+  }
+  .sr-pricing tbody th { font-size: 1.15rem; padding-bottom: 0.45rem; }
+  .sr-pricing tbody td { display: flex; justify-content: space-between; gap: 1rem; }
+  .sr-pricing tbody td::before { content: attr(data-label); color: var(--muted); }
+}
+.sr-article-end { margin-top: 2rem; }
+.sr-article-end p { margin: 0 0 0.5rem; }
+.sr-article-end p:last-child { margin: 0; }
+
+@media (min-width: 56rem) {
+  .sr-card-links { gap: 0.5rem 0.6rem; font-size: 0.9rem; }
+  .sr-card-links .button { padding: 0.4rem 0.75rem; font-size: 0.9rem; white-space: nowrap; }
+}

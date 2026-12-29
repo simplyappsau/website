@@ -3,18 +3,219 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Simply Receipts | Receipt keeper for Australian businesses</title>
-  <meta name="description" content="Snap a receipt and Simply Receipts reads the date, total and supplier, names the file and files it in the right monthly folder. Share a month, a selection or an ongoing link with your accountant. First 10 receipts free. Coming soon to iOS, Android and web.">
+  <title>Simply Receipts: Receipt Scanner App for Australia (iPhone)</title>
+  <meta name="description" content="Snap a receipt and it&#x27;s saved and sorted by company, ready for tax time. Free for 10 scans, then from A$4.99/month. Download on iPhone.">
   <link rel="canonical" href="https://simplyapps.com.au/simply-receipts/">
   <link rel="icon" href="/assets/favicon.ico" sizes="any">
   <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <meta property="og:title" content="Simply Receipts | Receipt keeper for Australian businesses">
-  <meta property="og:description" content="Snap a receipt and Simply Receipts reads the date, total and supplier, names the file and files it in the right monthly folder. Share a month, a selection or an ongoing link with your accountant. First 10 receipts free. Coming soon to iOS, Android and web.">
+  <meta property="og:title" content="Simply Receipts: Receipt Scanner App for Australia (iPhone)">
+  <meta property="og:description" content="Snap a receipt and it&#x27;s saved and sorted by company, ready for tax time. Free for 10 scans, then from A$4.99/month. Download on iPhone.">
   <meta property="og:image" content="https://simplyapps.com.au/assets/simply-receipts-icon-512.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Simply Apps">
+  <meta property="og:url" content="https://simplyapps.com.au/simply-receipts/">
+  <meta property="og:locale" content="en_AU">
   <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/simply-receipts.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "Simply Receipts",
+      "url": "https://simplyapps.com.au/simply-receipts/",
+      "description": "Snap a receipt and it's saved and sorted by company, ready for tax time. Free for 10 scans, then from A$4.99/month. Download on iPhone.",
+      "operatingSystem": "iOS",
+      "applicationCategory": "BusinessApplication",
+      "image": "https://simplyapps.com.au/assets/simply-receipts-icon-512.png",
+      "downloadUrl": "https://apps.apple.com/au/app/simply-receipts-scan-save/id6841284710",
+      "installUrl": "https://apps.apple.com/au/app/simply-receipts-scan-save/id6841284710",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Simply Apps",
+        "url": "https://simplyapps.com.au/"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free",
+          "price": "0.00",
+          "priceCurrency": "AUD",
+          "description": "10 scans in total, 1 company",
+          "url": "https://simplyapps.com.au/simply-receipts/#pricing"
+        },
+        {
+          "@type": "Offer",
+          "name": "Basic (monthly)",
+          "price": "4.99",
+          "priceCurrency": "AUD",
+          "description": "100 a month scans, 1 company. Price includes GST.",
+          "url": "https://simplyapps.com.au/simply-receipts/#pricing",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "4.99",
+            "priceCurrency": "AUD",
+            "valueAddedTaxIncluded": true,
+            "billingDuration": "P1M"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Basic (yearly)",
+          "price": "49.90",
+          "priceCurrency": "AUD",
+          "description": "100 a month scans, 1 company. Price includes GST.",
+          "url": "https://simplyapps.com.au/simply-receipts/#pricing",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "49.90",
+            "priceCurrency": "AUD",
+            "valueAddedTaxIncluded": true,
+            "billingDuration": "P1Y"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Plus (monthly)",
+          "price": "9.99",
+          "priceCurrency": "AUD",
+          "description": "200 a month scans, 3 companies. Price includes GST.",
+          "url": "https://simplyapps.com.au/simply-receipts/#pricing",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "9.99",
+            "priceCurrency": "AUD",
+            "valueAddedTaxIncluded": true,
+            "billingDuration": "P1M"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Plus (yearly)",
+          "price": "99.90",
+          "priceCurrency": "AUD",
+          "description": "200 a month scans, 3 companies. Price includes GST.",
+          "url": "https://simplyapps.com.au/simply-receipts/#pricing",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "99.90",
+            "priceCurrency": "AUD",
+            "valueAddedTaxIncluded": true,
+            "billingDuration": "P1Y"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro (monthly)",
+          "price": "19.99",
+          "priceCurrency": "AUD",
+          "description": "400 a month scans, 10 companies. Price includes GST.",
+          "url": "https://simplyapps.com.au/simply-receipts/#pricing",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "19.99",
+            "priceCurrency": "AUD",
+            "valueAddedTaxIncluded": true,
+            "billingDuration": "P1M"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro (yearly)",
+          "price": "199.00",
+          "priceCurrency": "AUD",
+          "description": "400 a month scans, 10 companies. Price includes GST.",
+          "url": "https://simplyapps.com.au/simply-receipts/#pricing",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "199.00",
+            "priceCurrency": "AUD",
+            "valueAddedTaxIncluded": true,
+            "billingDuration": "P1Y"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Business (monthly)",
+          "price": "39.99",
+          "priceCurrency": "AUD",
+          "description": "800 a month scans, 20 companies. Price includes GST.",
+          "url": "https://simplyapps.com.au/simply-receipts/#pricing",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "39.99",
+            "priceCurrency": "AUD",
+            "valueAddedTaxIncluded": true,
+            "billingDuration": "P1M"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Business (yearly)",
+          "price": "399.00",
+          "priceCurrency": "AUD",
+          "description": "800 a month scans, 20 companies. Price includes GST.",
+          "url": "https://simplyapps.com.au/simply-receipts/#pricing",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "399.00",
+            "priceCurrency": "AUD",
+            "valueAddedTaxIncluded": true,
+            "billingDuration": "P1Y"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does Simply Receipts cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simply Receipts is free for your first 10 scans. Paid plans, in Australian dollars including GST, are Basic at A$4.99 a month or A$49.90 a year, Plus at A$9.99 a month or A$99.90 a year, Pro at A$19.99 a month or A$199.00 a year, and Business at A$39.99 a month or A$399.00 a year. Subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do the free scans work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Free plan includes 10 scans in total for your account and 1 company. The 10 free scans do not renew each month, and deleting a receipt or a company does not give those scans back. Every paid plan, monthly or yearly, gives you a scan allowance each month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Simply Receipts available on Android or the web?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simply Receipts is available on iPhone only for now. There is no Android or web version of the app. Your accountant can still open a share link in a web browser to view and download the receipts you share."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I cancel my subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can cancel in your App Store account settings, and your plan continues until the end of the period you have paid for. After that, your subscription lapses: you cannot add new receipts, but you can still view your receipts and download a full ZIP. Your receipts and companies are scheduled for permanent deletion 6 months after the subscription lapses. Subscribing again before then cancels the scheduled deletion. Download anything you need before the deletion date, because deleted receipts cannot be recovered."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I downgrade my plan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A downgrade starts at your next renewal. If you have more companies than the new plan allows, the extra companies are locked. You can view receipts in a locked company and download a ZIP, but you cannot add, scan or edit receipts there. Locked companies and their receipts are permanently deleted 6 months after locking unless you unlock them, for example by upgrading to a plan with room for them."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -65,9 +266,11 @@
       <div class="wrap app-hero">
         <img class="app-icon large" src="/assets/simply-receipts-icon-512.png" width="128" height="128" alt="Simply Receipts">
         <div>
-          <p class="kicker">Coming soon to iOS, Android and the web</p>
-          <h1>Simply Receipts</h1>
-          <p class="lede">The simple receipt keeper for Australian businesses and sole traders. Snap a receipt, and Simply Receipts reads the date, total and supplier, names the file and files it in the right month. When it is time for your accountant, share a month, a selection or an ongoing link.</p>
+          <p class="kicker">Simply Receipts &middot; Now on iPhone</p>
+          <h1>Receipt scanner app for Australian small businesses</h1>
+          <p class="lede">Snap a receipt and it's saved and sorted. Start free with 10 scans, then plans from A$4.99 a month (incl. GST).</p>
+          <p class="cta-row"><a class="button" href="https://apps.apple.com/au/app/simply-receipts-scan-save/id6841284710">Download on the App Store</a> <a class="button ghost" href="#pricing">See plans and prices</a></p>
+          <p class="sr-availability">iPhone only for now</p>
         </div>
       </div>
     </section>
@@ -78,7 +281,7 @@
           <h2 id="auto-heading">What it does for you automatically</h2>
           <p class="auto-lead">Snap a receipt. Simply Receipts reads it, names it and files it, so you are not typing details or sorting folders at the end of the month.</p>
           <ol class="steps">
-            <li><strong>Snap.</strong> The app opens on the camera. Photograph a receipt on your phone, or upload one on the web.</li>
+            <li><strong>Snap.</strong> The app opens on the camera. Photograph a receipt with your iPhone, or add a photo from your photo library.</li>
             <li><strong>Detect.</strong> It reads the date, the total amount and the supplier from the photo. You can edit any of these if you need to.</li>
             <li><strong>Name.</strong> Each file is renamed with a number for that month, the amount and the supplier, for example <code>3 - $107.23 Medco Petroleum.jpg</code>.</li>
             <li><strong>File.</strong> The receipt goes into the right company&rsquo;s folder for the receipt date. You can keep more than one company in the same account.</li>
@@ -91,7 +294,7 @@
       <div class="wrap">
         <h2 id="features-heading">Features</h2>
         <ul class="feature-list two-col">
-          <li><strong>Camera-first capture</strong>The camera is the first screen, so recording a receipt takes seconds. On the web, you can also upload a photo.</li>
+          <li><strong>Camera-first capture</strong>The camera is the first screen, so recording a receipt takes seconds. You can also add a photo from your photo library.</li>
           <li><strong>Date, total and supplier, read for you</strong>These details are taken from the photo, and you can edit them if something needs correcting.</li>
           <li><strong>Auto-named files</strong>Each receipt is numbered in order for that month and named with the amount and supplier, for example <code>3 - $107.23 Medco Petroleum.jpg</code>.</li>
           <li><strong>Filed by company and month</strong>Receipts are organised into the right company&rsquo;s folder for the receipt date, ready for BAS or tax time.</li>
@@ -103,21 +306,65 @@
         </ul>
       </div>
     </section>
-    <section class="section" aria-labelledby="pricing-heading">
+    <section class="section" id="pricing" aria-labelledby="pricing-heading">
       <div class="wrap">
-        <h2 id="pricing-heading">Pricing</h2>
-        <div class="note">
-          <p><strong>Start free, then choose a plan.</strong></p>
-          <p>Your first 10 receipts are free. After that, choose a monthly or yearly plan. Plan prices will be shown in the app at launch.</p>
-        </div>
+        <h2 id="pricing-heading">Plans and pricing</h2>
+        <p class="auto-lead">All prices are in Australian dollars and include GST.</p>
+        <table class="sr-pricing">
+          <caption class="sr-caption">Simply Receipts plans</caption>
+          <thead><tr><th scope="col">Plan</th><th scope="col">Monthly</th><th scope="col">Yearly</th><th scope="col">Scans</th><th scope="col">Companies</th></tr></thead>
+          <tbody>
+              <tr><th scope="row">Free</th><td data-label="Monthly">A$0.00</td><td data-label="Yearly">—</td><td data-label="Scans">10 in total</td><td data-label="Companies">1</td></tr>
+              <tr><th scope="row">Basic</th><td data-label="Monthly">A$4.99</td><td data-label="Yearly">A$49.90</td><td data-label="Scans">100 a month</td><td data-label="Companies">1</td></tr>
+              <tr><th scope="row">Plus</th><td data-label="Monthly">A$9.99</td><td data-label="Yearly">A$99.90</td><td data-label="Scans">200 a month</td><td data-label="Companies">3</td></tr>
+              <tr><th scope="row">Pro</th><td data-label="Monthly">A$19.99</td><td data-label="Yearly">A$199.00</td><td data-label="Scans">400 a month</td><td data-label="Companies">10</td></tr>
+              <tr><th scope="row">Business</th><td data-label="Monthly">A$39.99</td><td data-label="Yearly">A$399.00</td><td data-label="Scans">800 a month</td><td data-label="Companies">20</td></tr>
+          </tbody>
+        </table>
+        <p class="sr-note">The Free plan's 10 scans are in total, for the life of your account. On paid plans, including yearly plans, your scan allowance renews every month. Paid plans renew automatically until cancelled.</p>
+      </div>
+    </section>
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="wrap faq">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+        <details>
+          <summary>How much does Simply Receipts cost?</summary>
+          <p>Simply Receipts is free for your first 10 scans. Paid plans, in Australian dollars including GST, are Basic at A$4.99 a month or A$49.90 a year, Plus at A$9.99 a month or A$99.90 a year, Pro at A$19.99 a month or A$199.00 a year, and Business at A$39.99 a month or A$399.00 a year. Subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period.</p>
+        </details>
+        <details>
+          <summary>How do the free scans work?</summary>
+          <p>The Free plan includes 10 scans in total for your account and 1 company. The 10 free scans do not renew each month, and deleting a receipt or a company does not give those scans back. Every paid plan, monthly or yearly, gives you a scan allowance each month.</p>
+        </details>
+        <details>
+          <summary>Is Simply Receipts available on Android or the web?</summary>
+          <p>Simply Receipts is available on iPhone only for now. There is no Android or web version of the app. Your accountant can still open a share link in a web browser to view and download the receipts you share.</p>
+        </details>
+        <details>
+          <summary>What happens if I cancel my subscription?</summary>
+          <p>You can cancel in your App Store account settings, and your plan continues until the end of the period you have paid for. After that, your subscription lapses: you cannot add new receipts, but you can still view your receipts and download a full ZIP. Your receipts and companies are scheduled for permanent deletion 6 months after the subscription lapses. Subscribing again before then cancels the scheduled deletion. Download anything you need before the deletion date, because deleted receipts cannot be recovered.</p>
+        </details>
+        <details>
+          <summary>What happens if I downgrade my plan?</summary>
+          <p>A downgrade starts at your next renewal. If you have more companies than the new plan allows, the extra companies are locked. You can view receipts in a locked company and download a ZIP, but you cannot add, scan or edit receipts there. Locked companies and their receipts are permanently deleted 6 months after locking unless you unlock them, for example by upgrading to a plan with room for them.</p>
+        </details>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="guides-heading">
+      <div class="wrap">
+        <h2 id="guides-heading">Guides to keeping receipts</h2>
+        <ul>
+          <li><a href="/how-long-to-keep-receipts-ato/">How long to keep receipts for the ATO</a></li>
+          <li><a href="/digital-receipts-ato/">Are digital copies of receipts OK for the ATO?</a></li>
+        </ul>
       </div>
     </section>
     <section class="section" aria-labelledby="avail-heading">
       <div class="wrap">
-        <h2 id="avail-heading">Availability</h2>
-        <p>Simply Receipts is in development and coming soon to the App Store, Google Play and the web. There are no download links yet; this page will be updated when it launches.</p>
-        <p class="cta-row"><a class="button" href="/support/">Support &amp; FAQ</a> <a class="button ghost" href="/simply-receipts/privacy/">Privacy policy</a> <a class="button ghost" href="/terms/">Terms of use</a></p>
-        <p class="small">Simply Receipts is published by Simply Apps, a business name of QA Advisers Pty Ltd. Questions: <a href="mailto:support@simplyapps.com.au">support@simplyapps.com.au</a>.</p>
+        <h2 id="avail-heading">Download Simply Receipts</h2>
+        <p>Simply Receipts is available now on the App Store. iPhone only for now.</p>
+        <p class="cta-row"><a class="button" href="https://apps.apple.com/au/app/simply-receipts-scan-save/id6841284710">Download on the App Store</a> <a class="button ghost" href="/support/">Support &amp; FAQ</a> <a class="button ghost" href="/simply-receipts/privacy/">Privacy policy</a> <a class="button ghost" href="/terms/">Terms of use</a></p>
+        <p class="small sr-note">Simply Receipts is published by Simply Apps, a business name of QA Advisers Pty Ltd. Questions: <a href="mailto:support@simplyapps.com.au">support@simplyapps.com.au</a>.</p>
+        <p class="small sr-note">Simply Receipts helps you keep digital copies of your receipts. You remain responsible for your own record-keeping obligations. Not affiliated with or endorsed by the ATO.</p>
       </div>
     </section>
   </main>
