@@ -20,7 +20,7 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="wrap header-inner home-header">
+    <div class="wrap header-inner">
       <a class="logo" href="/">
         <img src="/assets/simply-apps-logo-transparent.png" width="280" height="79" alt="Simply Apps">
       </a>
@@ -44,12 +44,21 @@
               </li>
             </ul>
           </li>
-          <li><a href="/simply-workflow/">Simply Workflow</a></li>
+          <li class="nav-dropdown nav-cloud">
+            <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="nav-online-menu" id="nav-online-button">Cloud Software <span class="nav-dropdown-caret" aria-hidden="true"></span></button>
+            <ul class="nav-dropdown-menu" id="nav-online-menu">
+              <li>
+                <a href="/simply-workflow/">
+                  <span class="nav-item-title">Simply Workflow</span>
+                  <span class="nav-item-sub">Online workflow software for accounting practices</span>
+                </a>
+              </li>
+            </ul>
+          </li>
           <li><a href="/about/">About</a></li>
           <li><a href="/support/">Support</a></li>
         </ul>
       </nav>
-      <a class="sw-signin" href="https://workflow.simplyapps.com.au/login" title="Sign in to Simply Workflow">Sign In</a>
     </div>
   </header>
   <main id="main">
