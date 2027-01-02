@@ -56,3 +56,15 @@
   .sr-card-links { gap: 0.5rem 0.6rem; font-size: 0.9rem; }
   .sr-card-links .button { padding: 0.4rem 0.75rem; font-size: 0.9rem; white-space: nowrap; }
 }
+
+/* Simply Receipts user guide */
+.sr-guide section, .sr-guide-toc { scroll-margin-top: 1rem; }
+.sr-guide section:first-of-type { margin-top: 2.5rem; }
+.sr-guide > section > h2:first-child { margin-top: 2.5rem; }
+.sr-guide-toc h2 { margin-top: 0; }
+.sr-guide ol, .sr-guide ul { padding-left: 1.35rem; }
+.sr-guide li { margin-bottom: .4rem; }
+.sr-guide figure { margin: 1.5rem 0; text-align: center; }
+.sr-guide figure img { display: block; width: 100%; max-width: 18rem; height: auto; margin: 0 auto; border: 1px solid var(--line); border-radius: .75rem; }
+.sr-guide figcaption { margin-top: .5rem; color: var(--muted); font-size: .9rem; }
+.sr-guide code { overflow-wrap: anywhere; }
